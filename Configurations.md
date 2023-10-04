@@ -1,1 +1,1 @@
-## This section contains documentation for configuring software and services to my preferences in order to reduce the amount of time with trial and error. 
+This section contains documentation for configuring software and services to my preferences in order to reduce the amount of time with trial and error. 
