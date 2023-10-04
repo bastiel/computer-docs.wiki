@@ -1,4 +1,4 @@
-# Nghi's Wiki to Configuring Personal and Professional Computers
+# [Nghi's Wiki to Configuring Personal and Professional Computers](https://github.com/bastiel/computer-docs)
 
 I created this because I'm constantly experimenting with my computers, and it helps to keep track of the different changes I make or bugs I encounter to minimize the amount of time I have to spend configuring my devices. 
 
